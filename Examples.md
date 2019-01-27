@@ -1,5 +1,5 @@
-# Command usage examples
+## Command usage examples
 
-# Error encountering examples
+## Error encountering examples and possible solutions
 
-# Actual processed images with the program
+## Actual processed images with the program
