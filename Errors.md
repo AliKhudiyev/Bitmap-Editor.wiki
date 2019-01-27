@@ -1,0 +1,1 @@
+There are several types of errors that the user may face with while running the program. These errors may occur due to either an appropriate usage or just program bugs. In case you find a bug please feel free to open up an issue about that. Besides, there are couple of things that the user should avoid to do while processing the image.
