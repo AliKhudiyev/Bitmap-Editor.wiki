@@ -7,11 +7,11 @@ There are 25 commands in total. They should be used with the appropriate paramet
 6. **show ruler** _size_
 7. **hide ruler**
 8. **detect borders**
-9. **crop** _[x1 y1] [x2 y2]_
+9. **crop** _[x y]_
 10. **vertical cut** _width_
 11. **horizontal cut** _height_
 12. **rotate** _angle_
-13. **scale** _onX onY_
+13. **scale** _[onX onY]_
 14. **draw point** _[x y]_
 15. **draw line** _[x1 y1] [x2 y2]_
 16. **draw triangle** _[x1 y1] [x2 y2] [x3 y3]_
