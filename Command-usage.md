@@ -21,8 +21,10 @@ There are 25 commands in total. They should be used with the appropriate paramet
 20. **set color** _[r g b]_
 21. **set thickness** _thickness_
 22. **set fill** _0/1_
-23. **magnify** _factor_
-24. **undo**
-25. **redo**
+23. **set coordinates** _[maxX maxY]_
+24. **magnify** _factor_
+25. **undo**
+26. **redo**
+27. **info**
 
 _Note: Commands are bold and parameter lists are italic!_
